@@ -1,0 +1,6 @@
+workload,nvsim_preset,policy,ipc,ipc_gain_pct,hit_rate_pct,nvm_writes,nvm_write_reduction_pct,max_nvm_way_writes,nvm_way_cv,lifetime_proxy,oracle_ipc_capture_pct,oracle_write_capture_pct,migrations_performed,write_energy_nj
+649.fotonik3d_s,stt-mram,unmanaged,0.2420,0.00,13.21,1953,0.00,168,0.109,1.000,100.0,100.0,0,4333.9
+649.fotonik3d_s,stt-mram,static,0.2394,-1.07,10.96,1749,10.45,131,0.030,1.234,100.0,100.0,15,3986.1
+649.fotonik3d_s,stt-mram,pc_reuse,0.2406,-0.57,12.38,1920,1.69,145,0.021,1.118,100.0,100.0,17,4284.2
+649.fotonik3d_s,stt-mram,prefetch_conf,0.2405,-0.61,12.46,1943,0.51,148,0.027,1.098,100.0,100.0,17,4324.9
+649.fotonik3d_s,stt-mram,oracle,0.2418,-0.08,13.13,1979,-1.33,147,0.016,1.097,100.0,100.0,0,4381.0
